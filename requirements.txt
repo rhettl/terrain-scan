@@ -1,0 +1,5 @@
+laspy[laszip]
+numpy
+scipy
+open3d
+matplotlib
